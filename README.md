@@ -1,13 +1,12 @@
 ### Shady Ismail
 
 Independent Scientific Software & Formal Verification Researcher  
-**ORCID:** [0009-0005-3920-2333](https://orcid.org/0009-0005-3920-2333) · **OpenAlex:** [A5160489416](https://openalex.org/authors/A5160489416) · **Web of Science ResearcherID:** [RPD-5756-2026](https://www.webofscience.com/wos/author/record/RPD-5756-2026) · **OSF:** [p8g74](https://osf.io/p8g74/)
+**ORCID:** [0009-0005-3920-2333](https://orcid.org/0009-0005-3920-2333) · **OpenAlex:** [A5160489416](https://openalex.org/authors/A5160489416) · **Web of Science ResearcherID:** [RPD-5756-2026](https://www.webofscience.com/wos/author/record/RPD-5756-2026) · **OSF:** [p8g74](https://osf.io/p8g74/)  
+**CERN Zenodo DOIs:** [`10.5281/zenodo.24563654`](https://doi.org/10.5281/zenodo.24563654) (`sciverify`) · [`10.5281/zenodo.24724798`](https://doi.org/10.5281/zenodo.24724798) (`viewport18-gate`) · [`10.5281/zenodo.24563658`](https://doi.org/10.5281/zenodo.24563658) (`sciverify-benchmarks`)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17191/badge)](https://www.bestpractices.dev/en/projects/17191)
 [![OpenSSF Scorecard (SciVerify)](https://api.scorecard.dev/projects/github.com/shady-ismail/sciverify/badge)](https://scorecard.dev/viewer/?uri=github.com/shady-ismail/sciverify)
 [![SWHID (SciVerify)](https://archive.softwareheritage.org/badge/swh:1:snp:218fe41a930d761f3244d5eefe9daa55ed6b1dc6/)](https://archive.softwareheritage.org/swh:1:snp:218fe41a930d761f3244d5eefe9daa55ed6b1dc6)
-[![DOI (SciVerify)](https://zenodo.org/badge/DOI/10.5281/zenodo.24563654.svg)](https://doi.org/10.5281/zenodo.24563654)
-[![DOI (viewport18-gate)](https://zenodo.org/badge/DOI/10.5281/zenodo.24724798.svg)](https://doi.org/10.5281/zenodo.24724798)
 
 #### Open Scientific Software & Reproducible Benchmarks
 
